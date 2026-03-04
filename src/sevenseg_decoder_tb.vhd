@@ -70,19 +70,19 @@ begin
 	test_process : process
 	begin
 	
-	   w_i_Hex <= x"4"; wait for 10ns;
+	   w_i_Hex <= x"4"; wait for 10 ns;
 	       assert (w_o_seg_n = "0011001") report "Bad with 4" severity failure;
-	   w_i_Hex <= x"5"; wait for 10ns;
+	   w_i_Hex <= x"5"; wait for 10 ns;
 	       assert (w_o_seg_n = "0010010") report "Bad with 5" severity failure;
-	   w_i_Hex <= x"7"; wait for 10ns;
+	   w_i_Hex <= x"7"; wait for 10 ns;
 	       assert (w_o_seg_n = "1111000") report "Bad with 7" severity failure;
-	   w_i_Hex <= x"8"; wait for 10ns;
+	   w_i_Hex <= x"8"; wait for 10 ns;
 	       assert (w_o_seg_n = "0000000") report "Bad with 8" severity failure;
-	   w_i_Hex <= x"A"; wait for 10ns;
+	   w_i_Hex <= x"A"; wait for 10 ns;
 	       assert (w_o_seg_n = "0001000") report "Bad with A" severity failure;
-	   w_i_Hex <= x"B"; wait for 10ns;
+	   w_i_Hex <= x"B"; wait for 10 ns;
 	       assert (w_o_seg_n = "0000011") report "Bad with B" severity failure;
-	   w_i_Hex <= x"F"; wait for 10ns;
+	   w_i_Hex <= x"F"; wait for 10 ns;
 	       assert (w_o_seg_n = "0001110") report "Bad with F" severity failure;
 	   wait;
 	
